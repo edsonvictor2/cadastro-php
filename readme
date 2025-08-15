@@ -1,0 +1,32 @@
+__Sistema de Cadastro de Cliente, ainda não finalizado!
+
+Este projeto é um sistema simples de cadastro de clientes, desenvolvido com HTML, CSS e PHP, que permite inserir dados pessoais e validar automaticamente telefone, CPF e CEP.
+
+__Funcionalidades
+
+Formulário para cadastro de cliente com os seguintes campos:
+
+Nome
+Idade
+Telefone
+Estado (lista suspensa com todos os estados brasileiros)
+Cidade
+CPF
+CEP
+
+__Validação no PHP:
+
+Telefone: deve conter exatamente 11 dígitos (DDD + número).
+
+CPF: deve conter exatamente 11 dígitos (formato aceito com ou sem pontos e traço).
+
+CEP: deve conter exatamente 8 dígitos (formato aceito com ou sem hífen).
+
+__Retorno de mensagens na tela informando se cada dado é válido ou inválido.
+
+Oque eu usei para desenvolver:
+
+HTML5 — Estrutura da página e formulário.
+CSS3 — Estilização da interface.
+PHP — Lógica de backend para validação dos dados.
+JavaScript — Preparado para futuras melhorias.
